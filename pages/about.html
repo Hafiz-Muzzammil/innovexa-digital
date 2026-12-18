@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About — Innovexa Digital</title>
+    <meta name="description" content="Meet the team behind Innovexa Digital and learn how we help growing businesses build and scale their digital presence.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Styles -->
+    <link rel="icon" type="image/png" href="../images/favicon.png">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <!-- 3D Network Background -->
+    <canvas id="network-canvas"></canvas>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="work.html" onclick="closeMobile()">Work</a>
+        <a href="services.html" onclick="closeMobile()">Services</a>
+        <a href="pricing.html" onclick="closeMobile()">Pricing</a>
+        <a href="about.html" onclick="closeMobile()">About</a>
+        <a href="blog.html" onclick="closeMobile()">Blog</a>
+        <a href="faq.html" onclick="closeMobile()">FAQ</a>
+        <a href="contact.html" onclick="closeMobile()" class="text-accent">Start a Project</a>
+    </div>
+
+    <!-- Navigation -->
+    <div class="nav-wrapper">
+        <nav id="main-nav" class="nav">
+            <a href="../index.html" class="nav-brand hover-target">
+                <img src="../images/logo-icon.png" alt="Innovexa Digital" style="height:32px;width:auto;display:block;">
+                <img src="../images/logo-wordmark.png" alt="Innovexa Digital" style="height:22px;width:auto;display:block;margin-top:6px;">
+            </a>
+            <div class="nav-links">
+                <a href="work.html" class="hover-target">Work</a>
+                <a href="services.html" class="hover-target">Services</a>
+                <a href="pricing.html" class="hover-target">Pricing</a>
+                <a href="about.html" class="hover-target active-link">About</a>
+                <a href="blog.html" class="hover-target">Blog</a>
+                <a href="faq.html" class="hover-target">FAQ</a>
+            </div>
+            <a href="contact.html" class="btn btn-primary hover-target" style="padding: 10px 24px; font-size: 0.875rem;">
+                Start a Project <i data-lucide="arrow-up-right" style="width:16px;height:16px"></i>
+            </a>
+            <button class="mobile-toggle hover-target" id="mobile-open"><i data-lucide="menu"></i></button>
+        </nav>
+    </div>
+
+    <!-- Page Hero -->
+    <header class="page-hero">
+        <div class="container">
+            <div class="hero-badge reveal">
+                <span class="pulse-dot"></span>
+                <span class="label-mono" style="margin-bottom:0; font-size:0.75rem">About Innovexa Digital</span>
+            </div>
+            <h1 class="text-display reveal" style="transition-delay:0.1s;">A Team Focused on <span class="text-gradient">Results.</span></h1>
+            <p class="text-body-lg reveal" style="transition-delay:0.2s;">We help businesses build and grow their digital presence with practical, proven strategies.</p>
+        </div>
+    </header>
+
+    <!-- Story -->
+    <section class="section">
+        <div class="container">
+            <div class="content-grid-2">
+                <div class="reveal">
+                    <img src="../images/about-team.jpg" alt="Innovexa Digital Team" style="border-radius: var(--radius-lg); width: 100%; aspect-ratio: 4/3; object-fit: cover; border: 1px solid var(--border-subtle);">
+                </div>
+                <div class="reveal" style="transition-delay:0.1s;">
+                    <span class="label-mono">OUR STORY</span>
+                    <h2 class="text-h2">Built for Businesses That Want to Grow.</h2>
+                    <p class="text-body-lg" style="max-width:100%; margin-bottom:16px;">Innovexa Digital started with a simple idea &mdash; make professional digital services accessible to growing businesses. We saw too many companies overpaying for mediocre work or getting sold solutions they didn't need.</p>
+                    <p class="text-body-lg" style="max-width:100%;">Today, we work with startups, local businesses, and service providers across industries. Our focus is on delivering work that drives real outcomes &mdash; more leads, better conversions, and efficient operations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values -->
+    <section class="section" style="background: rgba(2, 12, 27, 0.5); border-top: 1px solid var(--border-subtle);">
+        <div class="container">
+            <div class="text-center reveal" style="text-align:center; margin-bottom:64px;">
+                <span class="label-mono">OUR VALUES</span>
+                <h2 class="text-h2">How We Work.</h2>
+            </div>
+            <div class="content-grid-4">
+                <div class="value-card reveal hover-target">
+                    <span class="value-num">01</span>
+                    <h3>Results Over Hype</h3>
+                    <p>We focus on measurable outcomes &mdash; traffic, conversions, efficiency. Not fancy presentations or empty promises.</p>
+                </div>
+                <div class="value-card reveal hover-target" style="transition-delay:0.1s;">
+                    <span class="value-num">02</span>
+                    <h3>Transparent Communication</h3>
+                    <p>Clear timelines, honest pricing, and regular updates. You'll always know where your project stands.</p>
+                </div>
+                <div class="value-card reveal hover-target" style="transition-delay:0.2s;">
+                    <span class="value-num">03</span>
+                    <h3>Quality That Lasts</h3>
+                    <p>We build for longevity &mdash; clean code, solid architecture, and scalable solutions that grow with you.</p>
+                </div>
+                <div class="value-card reveal hover-target" style="transition-delay:0.3s;">
+                    <span class="value-num">04</span>
+                    <h3>Long-term Partnerships</h3>
+                    <p>Most of our clients stay with us because we become invested in their success. Your growth is our growth.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team -->
+    <section class="section">
+        <div class="container">
+            <div class="text-center reveal" style="text-align:center; margin-bottom:64px;">
+                <span class="label-mono">WORKING TOGETHER</span>
+                <h2 class="text-h2">What It's Like to Work With Innovexa Digital.</h2>
+            </div>
+            <div class="content-grid-4 team-grid">
+                <div class="value-card reveal hover-target">
+                    <div class="service-icon" style="margin-bottom:20px;"><i data-lucide="message-circle"></i></div>
+                    <h3>Direct Communication</h3>
+                    <p>You talk directly with the person building your project — no account managers, no relay chains.</p>
+                </div>
+                <div class="value-card reveal hover-target" style="transition-delay:0.1s;">
+                    <div class="service-icon" style="margin-bottom:20px;"><i data-lucide="file-text"></i></div>
+                    <h3>Clear, Itemized Pricing</h3>
+                    <p>Scope and cost are agreed before any code is written. No open-ended hours, no invoice surprises.</p>
+                </div>
+                <div class="value-card reveal hover-target" style="transition-delay:0.2s;">
+                    <div class="service-icon" style="margin-bottom:20px;"><i data-lucide="unlock"></i></div>
+                    <h3>You Own Everything</h3>
+                    <p>Full source code, credentials, and documentation handed over at the end. No lock-in, ever.</p>
+                </div>
+                <div class="value-card reveal hover-target" style="transition-delay:0.3s;">
+                    <div class="service-icon" style="margin-bottom:20px;"><i data-lucide="globe"></i></div>
+                    <h3>Remote-Friendly</h3>
+                    <p>Async updates, flexible call times, and clear timelines — built for clients working across time zones.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section" style="background: rgba(2, 12, 27, 0.5); border-top: 1px solid var(--border-subtle);">
+        <div class="container">
+            <div class="text-center reveal" style="text-align:center;">
+                <h2 class="text-h2">Let's Work Together.</h2>
+                <p class="text-body-lg" style="margin:0 auto 32px;">Have a project in mind? We'd love to hear about it.</p>
+                <div class="hero-actions" style="justify-content:center; margin-top:0;">
+                    <a href="contact.html" class="btn btn-primary hover-target">Book a Free Call <i data-lucide="arrow-right" style="width:18px;height:18px"></i></a>
+                    <a href="work.html" class="btn btn-outline hover-target">See Our Work</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="../index.html" class="nav-brand hover-target" style="margin-bottom: 24px;">
+                        <img src="../images/logo-icon.png" alt="Innovexa Digital" style="height:28px;width:auto;display:block;">
+                        <img src="../images/logo-wordmark.png" alt="Innovexa Digital" style="height:22px;width:auto;display:block;">
+                    </a>
+                    <p style="color:var(--text-secondary); max-width: 300px;">
+                        Digital solutions for growing businesses. Based in Pakistan, serving the world.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html" class="hover-target">Web Dev</a></li>
+                        <li><a href="services.html" class="hover-target">SEO</a></li>
+                        <li><a href="services.html" class="hover-target">AI Automation</a></li>
+                        <li><a href="services.html" class="hover-target">Branding</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html" class="hover-target">About</a></li>
+                        <li><a href="work.html" class="hover-target">Work</a></li>
+                        <li><a href="blog.html" class="hover-target">Blog</a></li>
+                        <li><a href="pricing.html" class="hover-target">Pricing</a></li>
+                        <li><a href="contact.html" class="hover-target">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="privacy.html" class="hover-target">Privacy</a></li>
+                        <li><a href="terms.html" class="hover-target">Terms</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div style="margin-top: 80px; padding-top: 32px; border-top: 1px solid var(--border-subtle); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;">
+                <p style="color:var(--text-secondary); font-size: 0.875rem;">&copy; 2026 Innovexa Digital. All rights reserved.</p>
+                <p class="label-mono" style="margin-bottom:0; font-size: 0.75rem;">WEB &bull; AI &bull; SEO &bull; GROWTH</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Innovexa Digital AI Assistant Chatbot -->
+    <div id="chatbot-tooltip" class="chatbot-tooltip">
+        <span>&#128075; Ask our AI assistant anything about our services!</span>
+        <button id="chatbot-tooltip-close" class="chatbot-tooltip-close" aria-label="Dismiss">&times;</button>
+    </div>
+    <button id="chatbot-toggle" class="chatbot-toggle hover-target" aria-label="Open AI chat assistant">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg>
+        <span class="chatbot-ai-badge">AI</span>
+    </button>
+
+    <div id="chatbot-panel" class="chatbot-panel">
+        <div class="chatbot-header">
+            <div class="chatbot-header-avatar">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg>
+            </div>
+            <div class="chatbot-header-text">
+                <h4>Innovexa Digital Assistant <span class="chatbot-header-badge">AI</span></h4>
+                <span class="chatbot-status"><span class="chatbot-status-dot"></span>Usually replies instantly</span>
+            </div>
+            <button type="button" id="chatbot-minimize" class="chatbot-minimize-btn hover-target" aria-label="Minimize chat">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+        </div>
+        <div id="chatbot-messages" class="chatbot-messages"></div>
+        <a href="https://wa.me/923344010031" target="_blank" class="chatbot-whatsapp-cta hover-target">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.008-.57-.008-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            Continue on WhatsApp
+        </a>
+        <form id="chatbot-form" class="chatbot-input-row">
+            <input type="text" id="chatbot-input" placeholder="Ask a question..." autocomplete="off">
+            <button type="submit" class="chatbot-send-btn hover-target" aria-label="Send message">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+        </form>
+    </div>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/923344010031" target="_blank" class="whatsapp-float hover-target" aria-label="Chat on WhatsApp">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.008-.57-.008-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+        </svg>
+    </a>
+
+    <!-- Scripts -->
+    <script src="../js/main.js"></script>
+</body>
+</html>

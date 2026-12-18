@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog — Innovexa Digital</title>
+    <meta name="description" content="Practical advice on web development, marketing, and growing your business online from Innovexa Digital.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Styles -->
+    <link rel="icon" type="image/png" href="../images/favicon.png">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <!-- 3D Network Background -->
+    <canvas id="network-canvas"></canvas>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="work.html" onclick="closeMobile()">Work</a>
+        <a href="services.html" onclick="closeMobile()">Services</a>
+        <a href="pricing.html" onclick="closeMobile()">Pricing</a>
+        <a href="about.html" onclick="closeMobile()">About</a>
+        <a href="blog.html" onclick="closeMobile()">Blog</a>
+        <a href="faq.html" onclick="closeMobile()">FAQ</a>
+        <a href="contact.html" onclick="closeMobile()" class="text-accent">Start a Project</a>
+    </div>
+
+    <!-- Navigation -->
+    <div class="nav-wrapper">
+        <nav id="main-nav" class="nav">
+            <a href="../index.html" class="nav-brand hover-target">
+                <img src="../images/logo-icon.png" alt="Innovexa Digital" style="height:32px;width:auto;display:block;">
+                <img src="../images/logo-wordmark.png" alt="Innovexa Digital" style="height:22px;width:auto;display:block;margin-top:6px;">
+            </a>
+            <div class="nav-links">
+                <a href="work.html" class="hover-target">Work</a>
+                <a href="services.html" class="hover-target">Services</a>
+                <a href="pricing.html" class="hover-target">Pricing</a>
+                <a href="about.html" class="hover-target">About</a>
+                <a href="blog.html" class="hover-target active-link">Blog</a>
+                <a href="faq.html" class="hover-target">FAQ</a>
+            </div>
+            <a href="contact.html" class="btn btn-primary hover-target" style="padding: 10px 24px; font-size: 0.875rem;">
+                Start a Project <i data-lucide="arrow-up-right" style="width:16px;height:16px"></i>
+            </a>
+            <button class="mobile-toggle hover-target" id="mobile-open"><i data-lucide="menu"></i></button>
+        </nav>
+    </div>
+
+    <!-- Page Hero -->
+    <header class="page-hero">
+        <div class="container">
+            <div class="hero-badge reveal">
+                <span class="pulse-dot"></span>
+                <span class="label-mono" style="margin-bottom:0; font-size:0.75rem">Blog</span>
+            </div>
+            <h1 class="text-display reveal" style="transition-delay:0.1s;">Insights & <span class="text-gradient">Strategies.</span></h1>
+            <p class="text-body-lg reveal" style="transition-delay:0.2s;">Practical advice on web development, marketing, and growing your business online.</p>
+        </div>
+    </header>
+
+    <!-- Featured Post -->
+    <section class="section" style="padding-bottom:0;">
+        <div class="container">
+            <a href="blog-post.html" class="blog-featured reveal hover-target">
+                <div class="blog-featured-img"><img src="../images/blog-seo-2025.jpg" alt="How AI is Changing SEO in 2025" loading="lazy"></div>
+                <div class="blog-featured-content">
+                    <span class="tag">SEO</span>
+                    <h2 class="text-h2" style="margin-top:14px;">How AI is Changing SEO in 2025</h2>
+                    <p class="text-body-lg" style="max-width:100%;">What actually works for search visibility now &mdash; and what outdated tactics you should leave behind.</p>
+                    <p class="label-mono" style="margin-top:16px; margin-bottom:0; font-size:0.75rem;">January 15, 2025 &middot; 8 min read</p>
+                    <span class="blog-link" style="margin-top:18px;">Read article &rarr;</span>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Blog Grid -->
+    <section class="section">
+        <div class="container">
+            <div class="blog-grid">
+                <a href="blog-ecommerce-blueprint.html" class="blog-card reveal hover-target">
+                    <div class="blog-card-img"><img src="../images/blog-ecommerce-blueprint.jpg" alt="Building an Online Store That Actually Sells" loading="lazy"></div>
+                    <div class="blog-card-body">
+                        <span class="tag">Ecommerce</span>
+                        <h3>Building an Online Store That Actually Sells</h3>
+                        <p>Key principles for designing ecommerce experiences that convert visitors into customers.</p>
+                        <span class="blog-link">Read more &rarr;</span>
+                    </div>
+                </a>
+                <a href="blog-website-conversion.html" class="blog-card reveal hover-target" style="transition-delay:0.1s;">
+                    <div class="blog-card-img"><img src="../images/blog-website-conversion.jpg" alt="Why Most Business Sites Don't Convert" loading="lazy"></div>
+                    <div class="blog-card-body">
+                        <span class="tag">Web Design</span>
+                        <h3>Why Most Business Sites Don't Convert</h3>
+                        <p>Common mistakes and practical fixes you can implement without a complete rebuild.</p>
+                        <span class="blog-link">Read more &rarr;</span>
+                    </div>
+                </a>
+                <a href="blog-ai-agents.html" class="blog-card reveal hover-target" style="transition-delay:0.2s;">
+                    <div class="blog-card-img"><img src="../images/blog-ai-agents.jpg" alt="Practical AI Automation for Small Business" loading="lazy"></div>
+                    <div class="blog-card-body">
+                        <span class="tag">AI</span>
+                        <h3>Practical AI Automation for Small Business</h3>
+                        <p>Real ways to use AI to save time, reduce costs, and improve customer experience.</p>
+                        <span class="blog-link">Read more &rarr;</span>
+                    </div>
+                </a>
+                <a href="blog-app-future.html" class="blog-card reveal hover-target">
+                    <div class="blog-card-img"><img src="../images/blog-app-future.jpg" alt="Web App vs Mobile App: What to Choose" loading="lazy"></div>
+                    <div class="blog-card-body">
+                        <span class="tag">Development</span>
+                        <h3>Web App vs Mobile App: What to Choose</h3>
+                        <p>A practical guide to deciding which platform makes sense for your business and budget.</p>
+                        <span class="blog-link">Read more &rarr;</span>
+                    </div>
+                </a>
+                <a href="blog-brand-ai.html" class="blog-card reveal hover-target" style="transition-delay:0.1s;">
+                    <div class="blog-card-img"><img src="../images/blog-brand-ai.jpg" alt="Building a Brand That People Remember" loading="lazy"></div>
+                    <div class="blog-card-body">
+                        <span class="tag">Branding</span>
+                        <h3>Building a Brand That People Remember</h3>
+                        <p>Why consistency, clarity, and authenticity matter more than trendy design.</p>
+                        <span class="blog-link">Read more &rarr;</span>
+                    </div>
+                </a>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section" style="background: rgba(2, 12, 27, 0.5); border-top: 1px solid var(--border-subtle);">
+        <div class="container">
+            <div class="text-center reveal" style="text-align:center;">
+                <h2 class="text-h2">Get Insights Delivered.</h2>
+                <p class="text-body-lg" style="margin:0 auto;">Weekly tips on web development, marketing, and business growth.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Subscribed!';">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit" class="btn btn-primary hover-target">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="../index.html" class="nav-brand hover-target" style="margin-bottom: 24px;">
+                        <img src="../images/logo-icon.png" alt="Innovexa Digital" style="height:28px;width:auto;display:block;">
+                        <img src="../images/logo-wordmark.png" alt="Innovexa Digital" style="height:22px;width:auto;display:block;">
+                    </a>
+                    <p style="color:var(--text-secondary); max-width: 300px;">
+                        Digital solutions for growing businesses. Based in Pakistan, serving the world.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html" class="hover-target">Web Dev</a></li>
+                        <li><a href="services.html" class="hover-target">SEO</a></li>
+                        <li><a href="services.html" class="hover-target">AI Automation</a></li>
+                        <li><a href="services.html" class="hover-target">Branding</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html" class="hover-target">About</a></li>
+                        <li><a href="work.html" class="hover-target">Work</a></li>
+                        <li><a href="blog.html" class="hover-target">Blog</a></li>
+                        <li><a href="pricing.html" class="hover-target">Pricing</a></li>
+                        <li><a href="contact.html" class="hover-target">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="privacy.html" class="hover-target">Privacy</a></li>
+                        <li><a href="terms.html" class="hover-target">Terms</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div style="margin-top: 80px; padding-top: 32px; border-top: 1px solid var(--border-subtle); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;">
+                <p style="color:var(--text-secondary); font-size: 0.875rem;">&copy; 2026 Innovexa Digital. All rights reserved.</p>
+                <p class="label-mono" style="margin-bottom:0; font-size: 0.75rem;">WEB &bull; AI &bull; SEO &bull; GROWTH</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Innovexa Digital AI Assistant Chatbot -->
+    <div id="chatbot-tooltip" class="chatbot-tooltip">
+        <span>&#128075; Ask our AI assistant anything about our services!</span>
+        <button id="chatbot-tooltip-close" class="chatbot-tooltip-close" aria-label="Dismiss">&times;</button>
+    </div>
+    <button id="chatbot-toggle" class="chatbot-toggle hover-target" aria-label="Open AI chat assistant">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg>
+        <span class="chatbot-ai-badge">AI</span>
+    </button>
+
+    <div id="chatbot-panel" class="chatbot-panel">
+        <div class="chatbot-header">
+            <div class="chatbot-header-avatar">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 8V4H8"/><rect width="16" height="12" x="4" y="8" rx="2"/><path d="M2 14h2"/><path d="M20 14h2"/><path d="M15 13v2"/><path d="M9 13v2"/></svg>
+            </div>
+            <div class="chatbot-header-text">
+                <h4>Innovexa Digital Assistant <span class="chatbot-header-badge">AI</span></h4>
+                <span class="chatbot-status"><span class="chatbot-status-dot"></span>Usually replies instantly</span>
+            </div>
+            <button type="button" id="chatbot-minimize" class="chatbot-minimize-btn hover-target" aria-label="Minimize chat">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+        </div>
+        <div id="chatbot-messages" class="chatbot-messages"></div>
+        <a href="https://wa.me/923344010031" target="_blank" class="chatbot-whatsapp-cta hover-target">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.008-.57-.008-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            Continue on WhatsApp
+        </a>
+        <form id="chatbot-form" class="chatbot-input-row">
+            <input type="text" id="chatbot-input" placeholder="Ask a question..." autocomplete="off">
+            <button type="submit" class="chatbot-send-btn hover-target" aria-label="Send message">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+        </form>
+    </div>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/923344010031" target="_blank" class="whatsapp-float hover-target" aria-label="Chat on WhatsApp">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.008-.57-.008-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+        </svg>
+    </a>
+
+    <!-- Scripts -->
+    <script src="../js/main.js"></script>
+</body>
+</html>
